@@ -43,16 +43,16 @@
     "@types/node": "^26.1.0",
     "@typescript-eslint/eslint-plugin": "^8.62.1",
     "@typescript-eslint/parser": "^8.62.1",
-    "@vitest/browser": "^4.1.10",
-    "@vitest/browser-playwright": "^4.1.10",
-    "@vitest/coverage-v8": "^4.1.10",
+    "@vitest/browser": "^4.1.12",
+    "@vitest/browser-playwright": "^4.1.12",
+    "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^10.6.0",
     "eslint-plugin-powerbi-visuals": "^1.1.1",
     "playwright": "^1.61.1",
     "powerbi-visuals-api": "^5.11.0",
     "powerbi-visuals-utils-testutils": "^7.0.1",
     "typescript": "^6.0.3",
-    "vitest": "^4.1.10"
+    "vitest": "^4.1.12"
   },
   "dependencies": {
     "d3-selection": "^3.0.0",
